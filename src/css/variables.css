@@ -1,0 +1,16 @@
+/* Colors */
+
+/* Primary */
+
+:root {
+--supervisor-border-color: hsl(180, 62%, 55%);
+--team-builder-border-color: hsl(0, 78%, 62%);
+--karma-border-color: hsl(34, 97%, 64%);
+--calculator-border-color: hsl(212, 86%, 64%);
+
+/* Neutral */
+
+--title-color: hsl(234, 12%, 34%);
+--text-color: hsl(212, 6%, 44%);
+--bg-color: hsl(0, 0%, 100%);
+}
